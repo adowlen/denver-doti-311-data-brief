@@ -1,0 +1,1783 @@
+{
+ "dataset": "DOTI_311_Service_Request_Calls_-_Public_View (DOTI_311_Calls), Denver Open Data Catalog, ArcGIS FeatureServer layer 2, services1.arcgis.com/zdB7qR0BtYrg0Xpl",
+ "snapshot_date": "2026-12-25",
+ "rows_total": 29956,
+ "created_range": [
+  "2023-12-21 18:45:06",
+  "2026-12-20 03:10:07"
+ ],
+ "created_by_year": {
+  "2023": 143,
+  "2024": 10845,
+  "2025": 9764,
+  "2026": 9204
+ },
+ "closed_rows": 28393,
+ "open_or_no_closed_date_rows": 1563,
+ "closed_share_pct_derived": 94.78,
+ "overall_median_close_days_derived": 3.79,
+ "overall_mean_close_days_derived": 36.52,
+ "overall_p90_close_days_derived": 105.3,
+ "case_type_field_note": "Case_Type__c is null on all rows; Issue_Name__C is used as the case-type field.",
+ "issue": [
+  {
+   "group": "Pothole",
+   "rows": 10836,
+   "share_pct_derived": 36.17,
+   "closed_rows": 10786,
+   "median_close_days_derived": 1.88,
+   "p90_close_days_derived": 7.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TM - Urgent Traffic Safety Maintenance",
+   "rows": 4315,
+   "share_pct_derived": 14.4,
+   "closed_rows": 4197,
+   "median_close_days_derived": 1.68,
+   "p90_close_days_derived": 52.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TM - Transportation Sign Repair/Maintenance",
+   "rows": 3359,
+   "share_pct_derived": 11.21,
+   "closed_rows": 3181,
+   "median_close_days_derived": 10.14,
+   "p90_close_days_derived": 150.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - Traffic Sign Request",
+   "rows": 2361,
+   "share_pct_derived": 7.88,
+   "closed_rows": 1951,
+   "median_close_days_derived": 48.28,
+   "p90_close_days_derived": 358.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SME - Street Alley Paving Request or Repair",
+   "rows": 1656,
+   "share_pct_derived": 5.53,
+   "closed_rows": 1600,
+   "median_close_days_derived": 5.95,
+   "p90_close_days_derived": 29.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - Intersection Concern",
+   "rows": 1198,
+   "share_pct_derived": 4.0,
+   "closed_rows": 1021,
+   "median_close_days_derived": 39.96,
+   "p90_close_days_derived": 354.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - Pavement Markings Request",
+   "rows": 979,
+   "share_pct_derived": 3.27,
+   "closed_rows": 839,
+   "median_close_days_derived": 70.89,
+   "p90_close_days_derived": 397.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SME - Curb/Gutter Repair",
+   "rows": 759,
+   "share_pct_derived": 2.53,
+   "closed_rows": 706,
+   "median_close_days_derived": 6.52,
+   "p90_close_days_derived": 30.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - Traffic Calming Measure",
+   "rows": 745,
+   "share_pct_derived": 2.49,
+   "closed_rows": 605,
+   "median_close_days_derived": 13.94,
+   "p90_close_days_derived": 341.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - Traffic Signal Request",
+   "rows": 721,
+   "share_pct_derived": 2.41,
+   "closed_rows": 612,
+   "median_close_days_derived": 32.91,
+   "p90_close_days_derived": 347.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TM - Pavement Markings Maintenance",
+   "rows": 573,
+   "share_pct_derived": 1.91,
+   "closed_rows": 545,
+   "median_close_days_derived": 3.6,
+   "p90_close_days_derived": 153.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "CP - ADA Residential Signs",
+   "rows": 569,
+   "share_pct_derived": 1.9,
+   "closed_rows": 562,
+   "median_close_days_derived": 13.98,
+   "p90_close_days_derived": 39.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "CP - Parking Regulations",
+   "rows": 517,
+   "share_pct_derived": 1.73,
+   "closed_rows": 495,
+   "median_close_days_derived": 13.41,
+   "p90_close_days_derived": 130.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TP - Safe Routes to School",
+   "rows": 478,
+   "share_pct_derived": 1.6,
+   "closed_rows": 441,
+   "median_close_days_derived": 4.02,
+   "p90_close_days_derived": 196.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TP - Bike Lanes",
+   "rows": 298,
+   "share_pct_derived": 0.99,
+   "closed_rows": 279,
+   "median_close_days_derived": 6.31,
+   "p90_close_days_derived": 125.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SM - Infrastructure Concerns",
+   "rows": 183,
+   "share_pct_derived": 0.61,
+   "closed_rows": 176,
+   "median_close_days_derived": 5.93,
+   "p90_close_days_derived": 15.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TM - Street Light Repair",
+   "rows": 152,
+   "share_pct_derived": 0.51,
+   "closed_rows": 148,
+   "median_close_days_derived": 1.32,
+   "p90_close_days_derived": 24.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TD - School Related Request",
+   "rows": 98,
+   "share_pct_derived": 0.33,
+   "closed_rows": 92,
+   "median_close_days_derived": 6.23,
+   "p90_close_days_derived": 415.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "TP - Sidewalk Request",
+   "rows": 83,
+   "share_pct_derived": 0.28,
+   "closed_rows": 82,
+   "median_close_days_derived": 2.29,
+   "p90_close_days_derived": 7.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "SME - ADA Ramp Request",
+   "rows": 45,
+   "share_pct_derived": 0.15,
+   "closed_rows": 45,
+   "median_close_days_derived": 5.03,
+   "p90_close_days_derived": 27.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "CP - ADA Business Signs",
+   "rows": 20,
+   "share_pct_derived": 0.07,
+   "closed_rows": 20,
+   "median_close_days_derived": 13.52,
+   "p90_close_days_derived": 35.1,
+   "small_group_under_30": true
+  },
+  {
+   "group": "CP - Loading Zone",
+   "rows": 11,
+   "share_pct_derived": 0.04,
+   "closed_rows": 10,
+   "median_close_days_derived": 31.17,
+   "p90_close_days_derived": 243.5,
+   "small_group_under_30": true
+  }
+ ],
+ "department": [
+  {
+   "group": "Street Maintenance",
+   "rows": 11487,
+   "share_pct_derived": 38.35,
+   "closed_rows": 11463,
+   "median_close_days_derived": 1.96,
+   "p90_close_days_derived": 8.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Transportation Maintenance",
+   "rows": 7918,
+   "share_pct_derived": 26.43,
+   "closed_rows": 7666,
+   "median_close_days_derived": 2.77,
+   "p90_close_days_derived": 97.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Transportation Design",
+   "rows": 6125,
+   "share_pct_derived": 20.45,
+   "closed_rows": 5052,
+   "median_close_days_derived": 42.0,
+   "p90_close_days_derived": 356.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Curbside & Parking",
+   "rows": 1487,
+   "share_pct_derived": 4.96,
+   "closed_rows": 1441,
+   "median_close_days_derived": 22.09,
+   "p90_close_days_derived": 187.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Street Maintenance-Engineering",
+   "rows": 1398,
+   "share_pct_derived": 4.67,
+   "closed_rows": 1366,
+   "median_close_days_derived": 4.96,
+   "p90_close_days_derived": 20.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Transportation Planning",
+   "rows": 609,
+   "share_pct_derived": 2.03,
+   "closed_rows": 601,
+   "median_close_days_derived": 3.34,
+   "p90_close_days_derived": 30.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "ROW Services",
+   "rows": 397,
+   "share_pct_derived": 1.33,
+   "closed_rows": 354,
+   "median_close_days_derived": 17.69,
+   "p90_close_days_derived": 104.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "311",
+   "rows": 155,
+   "share_pct_derived": 0.52,
+   "closed_rows": 155,
+   "median_close_days_derived": 1.73,
+   "p90_close_days_derived": 48.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Wastewater Ops",
+   "rows": 149,
+   "share_pct_derived": 0.5,
+   "closed_rows": 114,
+   "median_close_days_derived": 20.72,
+   "p90_close_days_derived": 81.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Parks",
+   "rows": 75,
+   "share_pct_derived": 0.25,
+   "closed_rows": 39,
+   "median_close_days_derived": 6.75,
+   "p90_close_days_derived": 45.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "ROWE",
+   "rows": 59,
+   "share_pct_derived": 0.2,
+   "closed_rows": 58,
+   "median_close_days_derived": 22.77,
+   "p90_close_days_derived": 368.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Solid Waste Management",
+   "rows": 29,
+   "share_pct_derived": 0.1,
+   "closed_rows": 28,
+   "median_close_days_derived": 29.89,
+   "p90_close_days_derived": 225.9,
+   "small_group_under_30": true
+  },
+  {
+   "group": "911/DPD",
+   "rows": 26,
+   "share_pct_derived": 0.09,
+   "closed_rows": 26,
+   "median_close_days_derived": 4.84,
+   "p90_close_days_derived": 114.9,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Forestry",
+   "rows": 19,
+   "share_pct_derived": 0.06,
+   "closed_rows": 19,
+   "median_close_days_derived": 24.96,
+   "p90_close_days_derived": 407.3,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Neighborhood Inspection Services",
+   "rows": 9,
+   "share_pct_derived": 0.03,
+   "closed_rows": 3,
+   "median_close_days_derived": 28.8,
+   "p90_close_days_derived": 105.6,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Recreation",
+   "rows": 7,
+   "share_pct_derived": 0.02,
+   "closed_rows": 2,
+   "median_close_days_derived": 303.7,
+   "p90_close_days_derived": 329.4,
+   "small_group_under_30": true
+  },
+  {
+   "group": "City Council - District 10",
+   "rows": 2,
+   "share_pct_derived": 0.01,
+   "closed_rows": 2,
+   "median_close_days_derived": 20.94,
+   "p90_close_days_derived": 37.7,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Library",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 6.75,
+   "p90_close_days_derived": 6.8,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Inspections",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 6.02,
+   "p90_close_days_derived": 6.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "City Council - District 8",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 0.0,
+   "p90_close_days_derived": 0.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "CPD - General",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Sheriff",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 4.99,
+   "p90_close_days_derived": 5.0,
+   "small_group_under_30": true
+  }
+ ],
+ "agency": [
+  {
+   "group": "Public Works",
+   "rows": 29658,
+   "share_pct_derived": 99.01,
+   "closed_rows": 28143,
+   "median_close_days_derived": 3.79,
+   "p90_close_days_derived": 105.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "311",
+   "rows": 155,
+   "share_pct_derived": 0.52,
+   "closed_rows": 155,
+   "median_close_days_derived": 1.73,
+   "p90_close_days_derived": 48.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Parks & Recreation",
+   "rows": 101,
+   "share_pct_derived": 0.34,
+   "closed_rows": 60,
+   "median_close_days_derived": 10.44,
+   "p90_close_days_derived": 264.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Safety",
+   "rows": 27,
+   "share_pct_derived": 0.09,
+   "closed_rows": 27,
+   "median_close_days_derived": 4.99,
+   "p90_close_days_derived": 112.5,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Community Planning & Development",
+   "rows": 10,
+   "share_pct_derived": 0.03,
+   "closed_rows": 3,
+   "median_close_days_derived": 28.8,
+   "p90_close_days_derived": 105.6,
+   "small_group_under_30": true
+  },
+  {
+   "group": "City Council",
+   "rows": 3,
+   "share_pct_derived": 0.01,
+   "closed_rows": 3,
+   "median_close_days_derived": 0.01,
+   "p90_close_days_derived": 33.5,
+   "small_group_under_30": true
+  },
+  {
+   "group": "External Agency",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 6.75,
+   "p90_close_days_derived": 6.8,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Excise & License",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 6.02,
+   "p90_close_days_derived": 6.0,
+   "small_group_under_30": true
+  }
+ ],
+ "status": [
+  {
+   "group": "Closed - Answer Provided",
+   "rows": 22207,
+   "share_pct_derived": 74.13,
+   "closed_rows": 22207,
+   "median_close_days_derived": 3.9,
+   "p90_close_days_derived": 113.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Duplicate Case",
+   "rows": 1570,
+   "share_pct_derived": 5.24,
+   "closed_rows": 1570,
+   "median_close_days_derived": 1.07,
+   "p90_close_days_derived": 8.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Routed to Agency",
+   "rows": 1175,
+   "share_pct_derived": 3.92,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Transferred to External Agency",
+   "rows": 891,
+   "share_pct_derived": 2.97,
+   "closed_rows": 891,
+   "median_close_days_derived": 0.67,
+   "p90_close_days_derived": 6.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Out of Jurisdiction",
+   "rows": 740,
+   "share_pct_derived": 2.47,
+   "closed_rows": 740,
+   "median_close_days_derived": 0.85,
+   "p90_close_days_derived": 5.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Duplicate",
+   "rows": 510,
+   "share_pct_derived": 1.7,
+   "closed_rows": 510,
+   "median_close_days_derived": 2.83,
+   "p90_close_days_derived": 29.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Approved",
+   "rows": 483,
+   "share_pct_derived": 1.61,
+   "closed_rows": 483,
+   "median_close_days_derived": 36.14,
+   "p90_close_days_derived": 217.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Other",
+   "rows": 387,
+   "share_pct_derived": 1.29,
+   "closed_rows": 387,
+   "median_close_days_derived": 5.91,
+   "p90_close_days_derived": 48.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Re-Routed",
+   "rows": 271,
+   "share_pct_derived": 0.9,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - No Response from Customer",
+   "rows": 234,
+   "share_pct_derived": 0.78,
+   "closed_rows": 234,
+   "median_close_days_derived": 33.8,
+   "p90_close_days_derived": 51.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - In Compliance",
+   "rows": 219,
+   "share_pct_derived": 0.73,
+   "closed_rows": 219,
+   "median_close_days_derived": 26.65,
+   "p90_close_days_derived": 279.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Not Enough Info",
+   "rows": 218,
+   "share_pct_derived": 0.73,
+   "closed_rows": 218,
+   "median_close_days_derived": 1.54,
+   "p90_close_days_derived": 13.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Spam",
+   "rows": 198,
+   "share_pct_derived": 0.66,
+   "closed_rows": 198,
+   "median_close_days_derived": 6.06,
+   "p90_close_days_derived": 202.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Scheduled",
+   "rows": 181,
+   "share_pct_derived": 0.6,
+   "closed_rows": 181,
+   "median_close_days_derived": 6.93,
+   "p90_close_days_derived": 58.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Service Completed",
+   "rows": 164,
+   "share_pct_derived": 0.55,
+   "closed_rows": 164,
+   "median_close_days_derived": 86.33,
+   "p90_close_days_derived": 231.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - Not Approved",
+   "rows": 159,
+   "share_pct_derived": 0.53,
+   "closed_rows": 159,
+   "median_close_days_derived": 16.99,
+   "p90_close_days_derived": 163.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Closed - No Violation Found",
+   "rows": 78,
+   "share_pct_derived": 0.26,
+   "closed_rows": 78,
+   "median_close_days_derived": 13.79,
+   "p90_close_days_derived": 111.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Referred Out",
+   "rows": 73,
+   "share_pct_derived": 0.24,
+   "closed_rows": 73,
+   "median_close_days_derived": 5.99,
+   "p90_close_days_derived": 79.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "New",
+   "rows": 58,
+   "share_pct_derived": 0.19,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": false
+  },
+  {
+   "group": "In-Progress",
+   "rows": 28,
+   "share_pct_derived": 0.09,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Created in Error",
+   "rows": 21,
+   "share_pct_derived": 0.07,
+   "closed_rows": 21,
+   "median_close_days_derived": 0.02,
+   "p90_close_days_derived": 6.1,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Canceled",
+   "rows": 18,
+   "share_pct_derived": 0.06,
+   "closed_rows": 18,
+   "median_close_days_derived": 4.8,
+   "p90_close_days_derived": 109.2,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Customer Updated",
+   "rows": 17,
+   "share_pct_derived": 0.06,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Cannot Complete",
+   "rows": 15,
+   "share_pct_derived": 0.05,
+   "closed_rows": 15,
+   "median_close_days_derived": 461.26,
+   "p90_close_days_derived": 540.3,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Resolved by Customer",
+   "rows": 8,
+   "share_pct_derived": 0.03,
+   "closed_rows": 8,
+   "median_close_days_derived": 0.67,
+   "p90_close_days_derived": 53.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Spam",
+   "rows": 7,
+   "share_pct_derived": 0.02,
+   "closed_rows": 7,
+   "median_close_days_derived": 2.05,
+   "p90_close_days_derived": 9.8,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed",
+   "rows": 6,
+   "share_pct_derived": 0.02,
+   "closed_rows": 6,
+   "median_close_days_derived": 493.77,
+   "p90_close_days_derived": 630.9,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Intake",
+   "rows": 6,
+   "share_pct_derived": 0.02,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Auth Obtained",
+   "rows": 4,
+   "share_pct_derived": 0.01,
+   "closed_rows": 4,
+   "median_close_days_derived": 117.35,
+   "p90_close_days_derived": 124.8,
+   "small_group_under_30": true
+  },
+  {
+   "group": "On Hold (Internal)",
+   "rows": 3,
+   "share_pct_derived": 0.01,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Pending Closure",
+   "rows": 3,
+   "share_pct_derived": 0.01,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Owner Abated",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 6.99,
+   "p90_close_days_derived": 7.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Closed - Photos",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 4.21,
+   "p90_close_days_derived": 4.2,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Re-Opened",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Waiting on Customer",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 0,
+   "median_close_days_derived": null,
+   "p90_close_days_derived": null,
+   "small_group_under_30": true
+  }
+ ],
+ "priority": [
+  {
+   "group": "Medium",
+   "rows": 25387,
+   "share_pct_derived": 84.75,
+   "closed_rows": 23951,
+   "median_close_days_derived": 4.1,
+   "p90_close_days_derived": 109.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "High",
+   "rows": 4567,
+   "share_pct_derived": 15.25,
+   "closed_rows": 4440,
+   "median_close_days_derived": 1.75,
+   "p90_close_days_derived": 58.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Low",
+   "rows": 2,
+   "share_pct_derived": 0.01,
+   "closed_rows": 2,
+   "median_close_days_derived": 347.86,
+   "p90_close_days_derived": 608.7,
+   "small_group_under_30": true
+  }
+ ],
+ "origin": [
+  {
+   "group": "PocketGov",
+   "rows": 17064,
+   "share_pct_derived": 56.96,
+   "closed_rows": 16055,
+   "median_close_days_derived": 3.77,
+   "p90_close_days_derived": 108.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Phone",
+   "rows": 12346,
+   "share_pct_derived": 41.21,
+   "closed_rows": 11826,
+   "median_close_days_derived": 3.77,
+   "p90_close_days_derived": 98.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Citibot",
+   "rows": 245,
+   "share_pct_derived": 0.82,
+   "closed_rows": 231,
+   "median_close_days_derived": 2.68,
+   "p90_close_days_derived": 111.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Email - 311",
+   "rows": 228,
+   "share_pct_derived": 0.76,
+   "closed_rows": 215,
+   "median_close_days_derived": 5.99,
+   "p90_close_days_derived": 105.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Email",
+   "rows": 54,
+   "share_pct_derived": 0.18,
+   "closed_rows": 49,
+   "median_close_days_derived": 21.83,
+   "p90_close_days_derived": 312.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Chat",
+   "rows": 10,
+   "share_pct_derived": 0.03,
+   "closed_rows": 9,
+   "median_close_days_derived": 14.79,
+   "p90_close_days_derived": 284.2,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Email - Mayor's Office",
+   "rows": 7,
+   "share_pct_derived": 0.02,
+   "closed_rows": 6,
+   "median_close_days_derived": 4.39,
+   "p90_close_days_derived": 39.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "City Council 8",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 531.99,
+   "p90_close_days_derived": 532.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Email - EXL Licenses",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 126.86,
+   "p90_close_days_derived": 126.9,
+   "small_group_under_30": true
+  }
+ ],
+ "neighborhood_top_by_rows": [],
+ "neighborhood": [
+  {
+   "group": "Central Park",
+   "rows": 1230,
+   "share_pct_derived": 4.11,
+   "closed_rows": 1167,
+   "median_close_days_derived": 4.83,
+   "p90_close_days_derived": 147.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Five Points",
+   "rows": 1160,
+   "share_pct_derived": 3.87,
+   "closed_rows": 1032,
+   "median_close_days_derived": 4.8,
+   "p90_close_days_derived": 65.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "South Park Hill",
+   "rows": 966,
+   "share_pct_derived": 3.22,
+   "closed_rows": 828,
+   "median_close_days_derived": 3.52,
+   "p90_close_days_derived": 71.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Speer",
+   "rows": 910,
+   "share_pct_derived": 3.04,
+   "closed_rows": 895,
+   "median_close_days_derived": 3.61,
+   "p90_close_days_derived": 56.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Capitol Hill",
+   "rows": 890,
+   "share_pct_derived": 2.97,
+   "closed_rows": 870,
+   "median_close_days_derived": 3.2,
+   "p90_close_days_derived": 34.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Lowry Field",
+   "rows": 803,
+   "share_pct_derived": 2.68,
+   "closed_rows": 758,
+   "median_close_days_derived": 23.16,
+   "p90_close_days_derived": 268.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Lincoln Park",
+   "rows": 777,
+   "share_pct_derived": 2.59,
+   "closed_rows": 728,
+   "median_close_days_derived": 2.92,
+   "p90_close_days_derived": 106.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Congress Park",
+   "rows": 700,
+   "share_pct_derived": 2.34,
+   "closed_rows": 680,
+   "median_close_days_derived": 2.95,
+   "p90_close_days_derived": 63.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Hampden",
+   "rows": 676,
+   "share_pct_derived": 2.26,
+   "closed_rows": 660,
+   "median_close_days_derived": 3.01,
+   "p90_close_days_derived": 22.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Sloan Lake",
+   "rows": 595,
+   "share_pct_derived": 1.99,
+   "closed_rows": 523,
+   "median_close_days_derived": 4.92,
+   "p90_close_days_derived": 363.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Cherry Creek",
+   "rows": 592,
+   "share_pct_derived": 1.98,
+   "closed_rows": 572,
+   "median_close_days_derived": 3.23,
+   "p90_close_days_derived": 107.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Berkeley",
+   "rows": 552,
+   "share_pct_derived": 1.84,
+   "closed_rows": 494,
+   "median_close_days_derived": 5.88,
+   "p90_close_days_derived": 354.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Highland",
+   "rows": 544,
+   "share_pct_derived": 1.82,
+   "closed_rows": 495,
+   "median_close_days_derived": 4.85,
+   "p90_close_days_derived": 108.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Gateway - Green Valley Ranch",
+   "rows": 532,
+   "share_pct_derived": 1.78,
+   "closed_rows": 516,
+   "median_close_days_derived": 4.67,
+   "p90_close_days_derived": 104.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Washington Virginia Vale",
+   "rows": 531,
+   "share_pct_derived": 1.77,
+   "closed_rows": 516,
+   "median_close_days_derived": 3.72,
+   "p90_close_days_derived": 120.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Virginia Village",
+   "rows": 523,
+   "share_pct_derived": 1.75,
+   "closed_rows": 512,
+   "median_close_days_derived": 2.98,
+   "p90_close_days_derived": 55.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "University Park",
+   "rows": 499,
+   "share_pct_derived": 1.67,
+   "closed_rows": 489,
+   "median_close_days_derived": 4.74,
+   "p90_close_days_derived": 29.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Hilltop",
+   "rows": 493,
+   "share_pct_derived": 1.65,
+   "closed_rows": 489,
+   "median_close_days_derived": 4.01,
+   "p90_close_days_derived": 141.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Washington Park West",
+   "rows": 485,
+   "share_pct_derived": 1.62,
+   "closed_rows": 469,
+   "median_close_days_derived": 4.57,
+   "p90_close_days_derived": 68.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Montbello",
+   "rows": 476,
+   "share_pct_derived": 1.59,
+   "closed_rows": 461,
+   "median_close_days_derived": 3.75,
+   "p90_close_days_derived": 105.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "West Colfax",
+   "rows": 470,
+   "share_pct_derived": 1.57,
+   "closed_rows": 422,
+   "median_close_days_derived": 5.64,
+   "p90_close_days_derived": 356.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "West Highland",
+   "rows": 468,
+   "share_pct_derived": 1.56,
+   "closed_rows": 426,
+   "median_close_days_derived": 3.97,
+   "p90_close_days_derived": 345.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Baker",
+   "rows": 461,
+   "share_pct_derived": 1.54,
+   "closed_rows": 449,
+   "median_close_days_derived": 3.5,
+   "p90_close_days_derived": 52.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Hale",
+   "rows": 448,
+   "share_pct_derived": 1.5,
+   "closed_rows": 435,
+   "median_close_days_derived": 4.0,
+   "p90_close_days_derived": 115.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Platt Park",
+   "rows": 439,
+   "share_pct_derived": 1.47,
+   "closed_rows": 431,
+   "median_close_days_derived": 4.37,
+   "p90_close_days_derived": 64.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Athmar Park",
+   "rows": 412,
+   "share_pct_derived": 1.38,
+   "closed_rows": 405,
+   "median_close_days_derived": 2.22,
+   "p90_close_days_derived": 28.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Washington Park",
+   "rows": 406,
+   "share_pct_derived": 1.36,
+   "closed_rows": 392,
+   "median_close_days_derived": 3.88,
+   "p90_close_days_derived": 114.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Sunnyside",
+   "rows": 404,
+   "share_pct_derived": 1.35,
+   "closed_rows": 350,
+   "median_close_days_derived": 3.99,
+   "p90_close_days_derived": 183.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Hampden South",
+   "rows": 396,
+   "share_pct_derived": 1.32,
+   "closed_rows": 383,
+   "median_close_days_derived": 3.72,
+   "p90_close_days_derived": 32.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "City Park West",
+   "rows": 387,
+   "share_pct_derived": 1.29,
+   "closed_rows": 377,
+   "median_close_days_derived": 3.01,
+   "p90_close_days_derived": 40.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Montclair",
+   "rows": 381,
+   "share_pct_derived": 1.27,
+   "closed_rows": 370,
+   "median_close_days_derived": 4.03,
+   "p90_close_days_derived": 146.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "North Capitol Hill",
+   "rows": 366,
+   "share_pct_derived": 1.22,
+   "closed_rows": 359,
+   "median_close_days_derived": 3.01,
+   "p90_close_days_derived": 36.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Belcaro",
+   "rows": 348,
+   "share_pct_derived": 1.16,
+   "closed_rows": 339,
+   "median_close_days_derived": 3.3,
+   "p90_close_days_derived": 108.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Jefferson Park",
+   "rows": 335,
+   "share_pct_derived": 1.12,
+   "closed_rows": 291,
+   "median_close_days_derived": 4.91,
+   "p90_close_days_derived": 382.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "North Park Hill",
+   "rows": 318,
+   "share_pct_derived": 1.06,
+   "closed_rows": 297,
+   "median_close_days_derived": 3.72,
+   "p90_close_days_derived": 45.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "University",
+   "rows": 303,
+   "share_pct_derived": 1.01,
+   "closed_rows": 290,
+   "median_close_days_derived": 4.21,
+   "p90_close_days_derived": 158.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Civic Center",
+   "rows": 299,
+   "share_pct_derived": 1.0,
+   "closed_rows": 288,
+   "median_close_days_derived": 4.49,
+   "p90_close_days_derived": 55.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Union Station",
+   "rows": 293,
+   "share_pct_derived": 0.98,
+   "closed_rows": 286,
+   "median_close_days_derived": 5.43,
+   "p90_close_days_derived": 154.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Whittier",
+   "rows": 289,
+   "share_pct_derived": 0.96,
+   "closed_rows": 257,
+   "median_close_days_derived": 3.83,
+   "p90_close_days_derived": 49.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "CBD",
+   "rows": 289,
+   "share_pct_derived": 0.96,
+   "closed_rows": 282,
+   "median_close_days_derived": 4.03,
+   "p90_close_days_derived": 80.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Ruby Hill",
+   "rows": 286,
+   "share_pct_derived": 0.95,
+   "closed_rows": 280,
+   "median_close_days_derived": 2.99,
+   "p90_close_days_derived": 34.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "City Park",
+   "rows": 285,
+   "share_pct_derived": 0.95,
+   "closed_rows": 273,
+   "median_close_days_derived": 2.91,
+   "p90_close_days_derived": 77.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Northeast Park Hill",
+   "rows": 282,
+   "share_pct_derived": 0.94,
+   "closed_rows": 275,
+   "median_close_days_derived": 4.56,
+   "p90_close_days_derived": 116.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "East Colfax",
+   "rows": 277,
+   "share_pct_derived": 0.92,
+   "closed_rows": 261,
+   "median_close_days_derived": 4.57,
+   "p90_close_days_derived": 100.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Globeville",
+   "rows": 274,
+   "share_pct_derived": 0.91,
+   "closed_rows": 258,
+   "median_close_days_derived": 4.01,
+   "p90_close_days_derived": 34.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Elyria Swansea",
+   "rows": 270,
+   "share_pct_derived": 0.9,
+   "closed_rows": 246,
+   "median_close_days_derived": 3.89,
+   "p90_close_days_derived": 33.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Westwood",
+   "rows": 270,
+   "share_pct_derived": 0.9,
+   "closed_rows": 243,
+   "median_close_days_derived": 4.09,
+   "p90_close_days_derived": 242.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Cheesman Park",
+   "rows": 270,
+   "share_pct_derived": 0.9,
+   "closed_rows": 254,
+   "median_close_days_derived": 4.97,
+   "p90_close_days_derived": 41.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Overland",
+   "rows": 254,
+   "share_pct_derived": 0.85,
+   "closed_rows": 248,
+   "median_close_days_derived": 4.29,
+   "p90_close_days_derived": 44.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "University Hills",
+   "rows": 241,
+   "share_pct_derived": 0.8,
+   "closed_rows": 236,
+   "median_close_days_derived": 3.74,
+   "p90_close_days_derived": 34.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Cole",
+   "rows": 238,
+   "share_pct_derived": 0.79,
+   "closed_rows": 215,
+   "median_close_days_derived": 5.04,
+   "p90_close_days_derived": 50.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "College View - South Platte",
+   "rows": 235,
+   "share_pct_derived": 0.78,
+   "closed_rows": 228,
+   "median_close_days_derived": 2.53,
+   "p90_close_days_derived": 26.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Barnum West",
+   "rows": 231,
+   "share_pct_derived": 0.77,
+   "closed_rows": 219,
+   "median_close_days_derived": 2.19,
+   "p90_close_days_derived": 152.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Harvey Park",
+   "rows": 231,
+   "share_pct_derived": 0.77,
+   "closed_rows": 230,
+   "median_close_days_derived": 1.98,
+   "p90_close_days_derived": 27.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "DIA",
+   "rows": 214,
+   "share_pct_derived": 0.71,
+   "closed_rows": 210,
+   "median_close_days_derived": 5.02,
+   "p90_close_days_derived": 140.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Barnum",
+   "rows": 192,
+   "share_pct_derived": 0.64,
+   "closed_rows": 182,
+   "median_close_days_derived": 4.03,
+   "p90_close_days_derived": 341.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Mar Lee",
+   "rows": 192,
+   "share_pct_derived": 0.64,
+   "closed_rows": 186,
+   "median_close_days_derived": 4.7,
+   "p90_close_days_derived": 136.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Cory - Merrill",
+   "rows": 185,
+   "share_pct_derived": 0.62,
+   "closed_rows": 174,
+   "median_close_days_derived": 3.55,
+   "p90_close_days_derived": 101.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Country Club",
+   "rows": 180,
+   "share_pct_derived": 0.6,
+   "closed_rows": 175,
+   "median_close_days_derived": 4.17,
+   "p90_close_days_derived": 137.4,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Villa Park",
+   "rows": 179,
+   "share_pct_derived": 0.6,
+   "closed_rows": 162,
+   "median_close_days_derived": 4.86,
+   "p90_close_days_derived": 348.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Regis",
+   "rows": 178,
+   "share_pct_derived": 0.59,
+   "closed_rows": 155,
+   "median_close_days_derived": 6.07,
+   "p90_close_days_derived": 240.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Skyland",
+   "rows": 175,
+   "share_pct_derived": 0.58,
+   "closed_rows": 156,
+   "median_close_days_derived": 5.23,
+   "p90_close_days_derived": 43.0,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Windsor",
+   "rows": 170,
+   "share_pct_derived": 0.57,
+   "closed_rows": 163,
+   "median_close_days_derived": 4.03,
+   "p90_close_days_derived": 136.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Goldsmith",
+   "rows": 169,
+   "share_pct_derived": 0.56,
+   "closed_rows": 165,
+   "median_close_days_derived": 3.57,
+   "p90_close_days_derived": 55.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Fort Logan",
+   "rows": 168,
+   "share_pct_derived": 0.56,
+   "closed_rows": 168,
+   "median_close_days_derived": 1.93,
+   "p90_close_days_derived": 20.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Auraria",
+   "rows": 166,
+   "share_pct_derived": 0.55,
+   "closed_rows": 154,
+   "median_close_days_derived": 4.22,
+   "p90_close_days_derived": 75.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Sun Valley",
+   "rows": 162,
+   "share_pct_derived": 0.54,
+   "closed_rows": 150,
+   "median_close_days_derived": 3.62,
+   "p90_close_days_derived": 173.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Clayton",
+   "rows": 146,
+   "share_pct_derived": 0.49,
+   "closed_rows": 119,
+   "median_close_days_derived": 2.97,
+   "p90_close_days_derived": 51.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Valverde",
+   "rows": 139,
+   "share_pct_derived": 0.46,
+   "closed_rows": 130,
+   "median_close_days_derived": 3.69,
+   "p90_close_days_derived": 52.3,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Harvey Park South",
+   "rows": 138,
+   "share_pct_derived": 0.46,
+   "closed_rows": 136,
+   "median_close_days_derived": 2.99,
+   "p90_close_days_derived": 41.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Chaffee Park",
+   "rows": 132,
+   "share_pct_derived": 0.44,
+   "closed_rows": 113,
+   "median_close_days_derived": 3.95,
+   "p90_close_days_derived": 348.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Marston",
+   "rows": 121,
+   "share_pct_derived": 0.4,
+   "closed_rows": 120,
+   "median_close_days_derived": 3.63,
+   "p90_close_days_derived": 32.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Rosedale",
+   "rows": 120,
+   "share_pct_derived": 0.4,
+   "closed_rows": 115,
+   "median_close_days_derived": 2.73,
+   "p90_close_days_derived": 61.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Wellshire",
+   "rows": 114,
+   "share_pct_derived": 0.38,
+   "closed_rows": 114,
+   "median_close_days_derived": 1.16,
+   "p90_close_days_derived": 11.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Southmoor Park",
+   "rows": 108,
+   "share_pct_derived": 0.36,
+   "closed_rows": 105,
+   "median_close_days_derived": 3.12,
+   "p90_close_days_derived": 42.6,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Bear Valley",
+   "rows": 90,
+   "share_pct_derived": 0.3,
+   "closed_rows": 89,
+   "median_close_days_derived": 3.0,
+   "p90_close_days_derived": 31.5,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Indian Creek",
+   "rows": 79,
+   "share_pct_derived": 0.26,
+   "closed_rows": 76,
+   "median_close_days_derived": 5.02,
+   "p90_close_days_derived": 223.7,
+   "small_group_under_30": false
+  },
+  {
+   "group": "Kennedy",
+   "rows": 9,
+   "share_pct_derived": 0.03,
+   "closed_rows": 9,
+   "median_close_days_derived": 2.47,
+   "p90_close_days_derived": 12.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "Ballpark",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 112.0,
+   "p90_close_days_derived": 112.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "baker",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 456.04,
+   "p90_close_days_derived": 456.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "ballpark",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 255.03,
+   "p90_close_days_derived": 255.0,
+   "small_group_under_30": true
+  },
+  {
+   "group": "al",
+   "rows": 1,
+   "share_pct_derived": 0.0,
+   "closed_rows": 1,
+   "median_close_days_derived": 3.64,
+   "p90_close_days_derived": 3.6,
+   "small_group_under_30": true
+  }
+ ],
+ "neighborhood_recorded_rows": 28620,
+ "neighborhood_null_rows": 1336,
+ "council": [
+  {
+   "group": "1.0",
+   "rows": 3186,
+   "share_pct_derived": 10.64,
+   "closed_rows": 2828,
+   "median_close_days_derived": 4.84,
+   "p90_close_days_derived": 349.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "2.0",
+   "rows": 1084,
+   "share_pct_derived": 3.62,
+   "closed_rows": 1071,
+   "median_close_days_derived": 2.72,
+   "p90_close_days_derived": 30.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "3.0",
+   "rows": 2679,
+   "share_pct_derived": 8.94,
+   "closed_rows": 2471,
+   "median_close_days_derived": 3.84,
+   "p90_close_days_derived": 249.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "4.0",
+   "rows": 1988,
+   "share_pct_derived": 6.64,
+   "closed_rows": 1941,
+   "median_close_days_derived": 3.03,
+   "p90_close_days_derived": 29.2,
+   "small_group_under_30": false
+  },
+  {
+   "group": "5.0",
+   "rows": 3541,
+   "share_pct_derived": 11.82,
+   "closed_rows": 3422,
+   "median_close_days_derived": 4.56,
+   "p90_close_days_derived": 161.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "6.0",
+   "rows": 2268,
+   "share_pct_derived": 7.57,
+   "closed_rows": 2197,
+   "median_close_days_derived": 3.87,
+   "p90_close_days_derived": 114.1,
+   "small_group_under_30": false
+  },
+  {
+   "group": "7.0",
+   "rows": 3746,
+   "share_pct_derived": 12.51,
+   "closed_rows": 3666,
+   "median_close_days_derived": 3.55,
+   "p90_close_days_derived": 49.8,
+   "small_group_under_30": false
+  },
+  {
+   "group": "8.0",
+   "rows": 2532,
+   "share_pct_derived": 8.45,
+   "closed_rows": 2424,
+   "median_close_days_derived": 4.05,
+   "p90_close_days_derived": 120.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "9.0",
+   "rows": 3161,
+   "share_pct_derived": 10.55,
+   "closed_rows": 2748,
+   "median_close_days_derived": 4.09,
+   "p90_close_days_derived": 47.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "10.0",
+   "rows": 3482,
+   "share_pct_derived": 11.62,
+   "closed_rows": 3381,
+   "median_close_days_derived": 3.78,
+   "p90_close_days_derived": 50.9,
+   "small_group_under_30": false
+  },
+  {
+   "group": "11.0",
+   "rows": 943,
+   "share_pct_derived": 3.15,
+   "closed_rows": 920,
+   "median_close_days_derived": 4.67,
+   "p90_close_days_derived": 106.2,
+   "small_group_under_30": false
+  }
+ ],
+ "council_recorded_rows": 28610,
+ "council_null_rows": 1346,
+ "control_origin": {
+  "note": "Internal control: close time by intake channel. PocketGov and Phone carry similar issue mixes at intake and record near-identical medians, so the department/issue differences are not an intake-channel artifact in this data.",
+  "PocketGov_median": 3.77,
+  "Phone_median": 3.77,
+  "PocketGov_closed": 16055,
+  "Phone_closed": 11826
+ },
+ "design_vs_street_maintenance_median_ratio_derived": 21.4,
+ "human_scale": {
+  "cases_per_day_derived": 27.4,
+  "pothole_share_pct_derived": 36.17
+ }
+}

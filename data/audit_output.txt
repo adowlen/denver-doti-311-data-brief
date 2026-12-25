@@ -1,0 +1,227 @@
+rows=29956
+
+## Case_Type__c null=29956 unique=0
+nan: 29956
+
+## STATUS null=0 unique=35
+'Closed - Answer Provided': 22207
+'Closed - Duplicate Case': 1570
+'Routed to Agency': 1175
+'Closed - Transferred to External Agency': 891
+'Closed - Out of Jurisdiction': 740
+'Closed - Duplicate': 510
+'Closed - Approved': 483
+'Closed - Other': 387
+'Re-Routed': 271
+'Closed - No Response from Customer': 234
+'Closed - In Compliance': 219
+'Closed - Not Enough Info': 218
+'Closed - Spam': 198
+'Closed - Scheduled': 181
+'Closed - Service Completed': 164
+'Closed - Not Approved': 159
+'Closed - No Violation Found': 78
+'Referred Out': 73
+'New': 58
+'In-Progress': 28
+'Closed - Created in Error': 21
+'Closed - Canceled': 18
+'Customer Updated': 17
+'Closed - Cannot Complete': 15
+'Closed - Resolved by Customer': 8
+'Spam': 7
+'Closed': 6
+'Intake': 6
+'Closed - Auth Obtained': 4
+'On Hold (Internal)': 3
+'Pending Closure': 3
+'Closed - Owner Abated': 1
+'Closed - Photos': 1
+'Re-Opened': 1
+'Waiting on Customer': 1
+
+## ASSIGNED_AGENCY__C null=0 unique=8
+'Public Works': 29658
+'311': 155
+'Parks & Recreation': 101
+'Safety': 27
+'Community Planning & Development': 10
+'City Council': 3
+'External Agency': 1
+'Excise & License': 1
+
+## Assigned_Department__c null=0 unique=22
+'Street Maintenance': 11487
+'Transportation Maintenance': 7918
+'Transportation Design': 6125
+'Curbside & Parking': 1487
+'Street Maintenance-Engineering': 1398
+'Transportation Planning': 609
+'ROW Services': 397
+'311': 155
+'Wastewater Ops': 149
+'Parks': 75
+'ROWE': 59
+'Solid Waste Management': 29
+'911/DPD': 26
+'Forestry': 19
+'Neighborhood Inspection Services': 9
+'Recreation': 7
+'City Council - District 10': 2
+'Library': 1
+'Inspections': 1
+'City Council - District 8': 1
+'CPD - General': 1
+'Sheriff': 1
+
+## PRIORITY null=0 unique=3
+'Medium': 25387
+'High': 4567
+'Low': 2
+
+## ORIGIN null=0 unique=9
+'PocketGov': 17064
+'Phone': 12346
+'Citibot': 245
+'Email - 311': 228
+'Email': 54
+'Chat': 10
+"Email - Mayor's Office": 7
+'City Council 8': 1
+'Email - EXL Licenses': 1
+
+## Issue_Name__C null=0 unique=22
+'Pothole': 10836
+'TM - Urgent Traffic Safety Maintenance': 4315
+'TM - Transportation Sign Repair/Maintenance': 3359
+'TD - Traffic Sign Request': 2361
+'SME - Street Alley Paving Request or Repair': 1656
+'TD - Intersection Concern': 1198
+'TD - Pavement Markings Request': 979
+'SME - Curb/Gutter Repair': 759
+'TD - Traffic Calming Measure': 745
+'TD - Traffic Signal Request': 721
+'TM - Pavement Markings Maintenance': 573
+'CP - ADA Residential Signs': 569
+'CP - Parking Regulations': 517
+'TP - Safe Routes to School': 478
+'TP - Bike Lanes': 298
+'SM - Infrastructure Concerns': 183
+'TM - Street Light Repair': 152
+'TD - School Related Request': 98
+'TP - Sidewalk Request': 83
+'SME - ADA Ramp Request': 45
+'CP - ADA Business Signs': 20
+'CP - Loading Zone': 11
+
+## Statistical_Neighborhood_District__c null=1336 unique=82
+nan: 1336
+'Central Park': 1230
+'Five Points': 1160
+'South Park Hill': 966
+'Speer': 910
+'Capitol Hill': 890
+'Lowry Field': 803
+'Lincoln Park': 777
+'Congress Park': 700
+'Hampden': 676
+'Sloan Lake': 595
+'Cherry Creek': 592
+'Berkeley': 552
+'Highland': 544
+'Gateway - Green Valley Ranch': 532
+'Washington Virginia Vale': 531
+'Virginia Village': 523
+'University Park': 499
+'Hilltop': 493
+'Washington Park West': 485
+'Montbello': 476
+'West Colfax': 470
+'West Highland': 468
+'Baker': 461
+'Hale': 448
+'Platt Park': 439
+'Athmar Park': 412
+'Washington Park': 406
+'Sunnyside': 404
+'Hampden South': 396
+'City Park West': 387
+'Montclair': 381
+'North Capitol Hill': 366
+'Belcaro': 348
+'Jefferson Park': 335
+'North Park Hill': 318
+'University': 303
+'Civic Center': 299
+'Union Station': 293
+'Whittier': 289
+'CBD': 289
+'Ruby Hill': 286
+'City Park': 285
+'Northeast Park Hill': 282
+'East Colfax': 277
+'Globeville': 274
+'Elyria Swansea': 270
+'Westwood': 270
+'Cheesman Park': 270
+'Overland': 254
+'University Hills': 241
+'Cole': 238
+'College View - South Platte': 235
+'Barnum West': 231
+'Harvey Park': 231
+'DIA': 214
+'Barnum': 192
+'Mar Lee': 192
+'Cory - Merrill': 185
+'Country Club': 180
+'Villa Park': 179
+'Regis': 178
+'Skyland': 175
+'Windsor': 170
+'Goldsmith': 169
+'Fort Logan': 168
+'Auraria': 166
+'Sun Valley': 162
+'Clayton': 146
+'Valverde': 139
+'Harvey Park South': 138
+'Chaffee Park': 132
+'Marston': 121
+'Rosedale': 120
+'Wellshire': 114
+'Southmoor Park': 108
+'Bear Valley': 90
+'Indian Creek': 79
+'Kennedy': 9
+'Ballpark': 1
+'baker': 1
+'ballpark': 1
+'al': 1
+
+## CITY_COUNCIL_DISTRICT__C null=1346 unique=11
+7.0: 3746
+5.0: 3541
+10.0: 3482
+1.0: 3186
+9.0: 3161
+3.0: 2679
+8.0: 2532
+6.0: 2268
+4.0: 1988
+nan: 1346
+2.0: 1084
+11.0: 943
+
+## IsClosed null=0 unique=2
+1: 28393
+0: 1563
+
+CreatedDate min=2023-12-21 18:45:06 max=2026-12-20 03:10:07 null=0
+ClosedDate min=2023-12-22 08:40:16 max=2026-12-19 16:10:31 null=1563
+close_days negative=0 zero=22 max=981.2361689814815
+Case_Type__c is null on all 29956 rows: the field carries no information; Issue_Name__C (0 nulls, 22 values) is used as the case-type field and labeled as such.
+ClosedDate null rows by IsClosed: {0: 1563}
+IsClosed=1 rows with ClosedDate present: 28393 of 28393
+Neighborhood recorded on 28620, excluded (null) 1336; excluded rows are 'not recorded', not a neighborhood.
+Council recorded on 28610, excluded (null) 1346

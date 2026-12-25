@@ -1,0 +1,3 @@
+42 days vs 2 days
+Transportation Design cases take a median of 42.0 days to close; Street Maintenance, 2.0
+Source: Denver Open Data Catalog, DOTI 311 Service Request Calls (layer 2), pulled 2026-12-25

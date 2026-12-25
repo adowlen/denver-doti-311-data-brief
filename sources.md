@@ -1,0 +1,15 @@
+# Sources - Denver DOTI 311 Service Requests, 2026-12-25
+
+Primary source: DOTI_311_Service_Request_Calls_-_Public_View (DOTI_311_Calls), Denver Open Data Catalog, ArcGIS FeatureServer layer 2, services1.arcgis.com/zdB7qR0BtYrg0Xpl, pulled live 2026-12-25. Server count 29,956 = pulled rows 29,956 (data/pull_log.json). Service data last-edit epoch 1797814026068 ms per service metadata. All figures are in stats.json; derived figures are labeled derived.
+
+- Total 29,956; closed (ClosedDate present) 28,393 (94.8 percent, derived); no ClosedDate 1,563 - stats.json rows_total, closed_rows, open_or_no_closed_date_rows.
+- Overall median close time 3.79 days, mean 36.52 days, p90 105.3 days (all derived) - stats.json.
+- Case_Type__c null on 29,956 of 29,956; Issue_Name__C populated on all rows, 22 values - data/audit_output.txt.
+- Issues: Pothole 10,836 (36.2 percent, derived), Urgent Traffic Safety Maintenance 4,315, Sign Repair/Maintenance 3,359, Traffic Sign Request 2,361, Street Alley Paving 1,656, Intersection Concern 1,198, Pavement Markings Request 979 - stats.json issue.
+- Issue medians (closed, derived): Pavement Markings Request 70.9 days (839 closed), Traffic Sign Request 48.3 (1,951), Intersection Concern 40.0 (1,021), Traffic Signal Request 32.9 (612), Pothole 1.9 (10,786), Urgent Traffic Safety Maintenance 1.7 (4,197), Street Light Repair 1.3 (148) - stats.json issue.
+- Department medians (closed, derived): Transportation Design 42.0 days (5,052 closed of 6,125), Street Maintenance 2.0 (11,463 of 11,487), Transportation Maintenance 2.8 (7,666 of 7,918), Curbside & Parking 22.1 (1,441 of 1,487); ratio Design/Street Maintenance 21.4 (derived) - stats.json department.
+- Neighborhoods (field recorded on 28,620; null 1,336): Central Park 1,230, Five Points 1,160, South Park Hill 966, Speer 910, Capitol Hill 890, Lowry Field 803 with median 23.2 days (758 closed, derived) - stats.json neighborhood. Lowry Field department split (Transportation Design 251 closed, median 124.7 days; Transportation Maintenance 314 closed, median 9.4 days) computed from data/doti_311_raw.csv at QA and recorded in verification.md.
+- Council districts (field recorded on 28,610; null 1,346): District 7 3,746, District 5 3,541, District 10 3,482; median range District 2 2.7 days to District 1 4.8 days (derived) - stats.json council.
+- Intake control: PocketGov 17,064 cases, Phone 12,346; closed medians 3.77 and 3.77 days (derived) - stats.json origin, control_origin.
+- Status: Closed - Answer Provided 22,207 (74.1 percent, derived) - stats.json status.
+- No external datasets were joined. Neighborhood and council district are fields in the source layer itself. Pavement-condition and traffic-calming comparisons named in Alex's pick were not computed as joins in this package: the brief reads requests, department, and geography from the DOTI ledger alone, and states that limit in Methods; the request geography is reported alongside the published pavement (2026-12-20) and traffic calming (2026-12-24) briefs only as series context in the pick, not as a joined finding.
